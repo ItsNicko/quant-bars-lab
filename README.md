@@ -2,7 +2,7 @@
 
 **Information bars vs clock bars, tested on real tick data.**
 
-Nick Franco, November 2026.
+Nicko Franco, November 2026.
 
 ---
 
