@@ -1,0 +1,19 @@
+# Tick and quote data: fetched per user, never committed (29 MB, Alpaca terms)
+data_ticks/
+data/
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets: keys come from environment variables only
+.env
+*.pem
+*.key
+
+# Local build artifacts
+charts_v4/
+test_output/
