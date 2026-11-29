@@ -107,7 +107,7 @@ Even at 1.91 bps, no EV interval clears zero. In the earlier v5.1 run with real 
 
 ## The One Report to Read
 
-**`report/Quant_Bars_Lab_Complete.pdf`**
+**`report/Quant_Bars_Lab_Report.pdf`**
 
 One consolidated report covering v1 through v5.1:
 
@@ -143,8 +143,7 @@ quant-bars-lab/
 │   ├── data_ticks/               # Raw trade CSVs (GME, SPY), gitignored
 │   └── charts_v4/                # Charts for the v4.1 report
 ├── report/
-│   ├── Quant_Bars_Lab_Complete.md    # Source markdown
-│   ├── Quant_Bars_Lab_Complete.pdf   # READ THIS
+│   ├── Quant_Bars_Lab_Report.pdf   # READ THIS
 │   ├── autocorr.png
 │   ├── accuracy.png
 │   └── equity.png
@@ -161,7 +160,7 @@ quant-bars-lab/
 
 **Data:** a free Alpaca account (IEX feed only: one exchange, single-digit market share, no aggressor flags). Keys go in environment variables. Nothing is hardcoded.
 
-```bash
+````bash
 # 1. Fetch data (takes about 2 min)
 export APCA_API_KEY_ID=your_key
 export APCA_API_SECRET_KEY=your_secret
@@ -179,15 +178,12 @@ python src/v5.py                  # results_v5.json
 # 5. Run v5.1 (cost ladder, frozen, capacity)
 python src/patch.py               # results_v51.json
 
-# 6. Build the consolidated PDF
-python build_pdf.py               # report/Quant_Bars_Lab_Complete.pdf
-```
 
 **Synthetic honesty check** (no keys, no downloads, runs in seconds):
 
 ```bash
 python src/test_pipeline.py
-```
+````
 
 On data with nothing to find, the pipeline finds nothing. That is the check v3 failed.
 

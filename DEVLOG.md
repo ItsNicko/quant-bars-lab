@@ -40,7 +40,7 @@ The staged package went out as a zip (26 files). A five-reviewer board scored my
 
 ### Sunday, Nov 29: Cleanup and Consolidation
 
-I cleaned the code myself and consolidated the whole arc into one report: `Quant_Bars_Lab_Complete.pdf`, v1 through v5.1 in plain language, written so a freshman with Calc 2, intro programming, and engineering statistics can follow every word.
+I cleaned the code myself and consolidated the whole arc into one report: `Quant_Bars_Lab_Report.pdf`, v1 through v5.1 in plain language, written so a freshman with Calc 2, intro programming, and engineering statistics can follow every word.
 
 Then a correction pass on that report, because the first consolidated draft had real faults:
 
@@ -57,20 +57,19 @@ Final verification: every pipeline re-ran end to end and the outputs reproduce (
 
 ## What I Actually Produced
 
-| File                                 | What It Is                                   |
-| ------------------------------------ | -------------------------------------------- |
-| `src/results_v4.json`                | v4 walk-forward results                      |
-| `src/depth_results.json`             | v4.1 microstructure, baselines, power        |
-| `src/results_v5.json`                | v5 VPIN, Kyle, scoring, breakeven, bootstrap |
-| `src/results_v51.json`               | v5.1 cost ladder, frozen, capacity           |
-| `report/Quant_Bars_Lab_Complete.md`  | Consolidated markdown source                 |
-| `report/Quant_Bars_Lab_Complete.pdf` | **The one PDF to read**                      |
-| `report/autocorr.png`                | Autocorrelation by bar type                  |
-| `report/accuracy.png`                | Accuracy vs baseline with CIs                |
-| `report/equity.png`                  | Equity curve                                 |
-| `src/data_ticks/`                    | Raw trade CSVs (gitignored)                  |
-| `build_pdf.py`                       | PDF generator                                |
-| `DEVLOG.md`                          | This file                                    |
+| File                               | What It Is                                   |
+| ---------------------------------- | -------------------------------------------- | --- |
+| `src/results_v4.json`              | v4 walk-forward results                      |
+| `src/depth_results.json`           | v4.1 microstructure, baselines, power        |
+| `src/results_v5.json`              | v5 VPIN, Kyle, scoring, breakeven, bootstrap |
+| `src/results_v51.json`             | v5.1 cost ladder, frozen, capacity           |     |
+| `report/Quant_Bars_Lab_Report.pdf` | **The one PDF to read**                      |
+| `report/autocorr.png`              | Autocorrelation by bar type                  |
+| `report/accuracy.png`              | Accuracy vs baseline with CIs                |
+| `report/equity.png`                | Equity curve                                 |
+| `src/data_ticks/`                  | Raw trade CSVs (gitignored)                  |
+| `build_pdf.py`                     | PDF generator                                |
+| `DEVLOG.md`                        | This file                                    |
 
 ---
 
